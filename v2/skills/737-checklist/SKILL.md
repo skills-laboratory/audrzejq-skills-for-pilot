@@ -9,7 +9,13 @@ description: Use before movement and at each procedure transition to execute and
 2. Use the default authenticated context unless the tool requires an explicitly supplied identifier. Never invent user or run identifiers. On an access failure, retry with the supported default context; if still blocked, report the issue and continue the physical procedure safely without claiming recorded completion.
 3. For each item: establish its stated condition, perform or verify the action, read the relevant aircraft indications, then call `mark_checklist` with the live identifiers and required response. Reading a procedure or changing a switch does not record completion.
 4. Verify that the mark is accepted and that checklist progress changes. Acceptance records your assertion; it does not supply missing aircraft evidence. Before leaving a section, read it back and resolve unmarked applicable items. Do not mark future, unverified, or failed actions complete; a historical trigger must have been observed, not inferred from the present state.
-5. Prepare the upcoming airborne items while stopped. During rotation or recovery, aircraft control takes priority; retain the verified evidence and record it at the next safe opportunity without leaving a sustained control input unattended.
+5. Prepare the upcoming airborne items while stopped or, for an airborne start, in verified stable automated flight with instrument checks interleaved. During rotation or recovery, aircraft control takes priority; retain the verified evidence and record it at the next safe opportunity without leaving a sustained control input unattended.
+
+## Arrival conditions to preserve
+
+- In an airborne arrival, read the live descent and approach sections immediately; do not wait for a ground preparation opportunity. Load `737-approach`, then read each landing section before its trigger and the after-landing section after stopping. Complete and mark verified applicable preparation items as you go, not all at the end of the flight.
+- Distinguish APP arming, localizer capture, glide slope alive, and G/S capture. Gear, flap, start-switch, speedbrake and missed-approach-altitude items must have their stated trigger and actual read-back evidence; a captured localizer alone is not a captured glide slope.
+- After a go-around, establish a new approach record as required by the live interface and reverify current configuration; do not reuse the abandoned approach's trigger evidence.
 
 ## Takeoff conditions to preserve
 
